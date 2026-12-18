@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# React
+node_modules/
+**/node_modules/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Logs
+*.log
